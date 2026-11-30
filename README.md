@@ -1,7 +1,17 @@
 # Dice Shaker for M5Stack Cardputer
 
-A pocket dice roller for the [M5Stack Cardputer](https://docs.m5stack.com/en/core/Cardputer)
-(ESP32-S3, 240×135 ST7789 display, 56-key keyboard, speaker).
+## Summary 
+
+A pocket dice roller for the [M5Stack Cardputer](https://docs.m5stack.com/en/core/Cardputer). Should be useful for any of those times when you need to role dice. Like any RPG? Even important life decisions?
+
+
+![](./pics/IMG_0949.jpeg)
+![](./pics/IMG_0951.jpeg)
+![](./pics/IMG_0952.jpeg)
+
+
+
+## Deets
 
 - Dice: d4, d6, d8, d10, d12, d20, d100 — throw 1 to 9 at once
 - True hardware randomness from the ESP32 RNG (`esp_random()`), without modulo bias
@@ -27,7 +37,6 @@ A pocket dice roller for the [M5Stack Cardputer](https://docs.m5stack.com/en/cor
 | `m` | Mute / unmute |
 | Shake (ADV only) | Roll |
 
-The bottom line of the screen shows a short version of this.
 
 ## Build and flash
 
